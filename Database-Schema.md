@@ -5,8 +5,8 @@
 |username   |string(150)|not null, unique|
 |email      |string(50) |not null, unique|
 |password   |           |not null        |
-|createdAt  |dete       |not null        |
-|updatedAt  |dete       |not null        |
+|createdAt  |date       |not null        |
+|updatedAt  |date       |not null        |
 * unique index on `username`
 * unique index on `email`
 * Sequelize `hasMany` `Routes` association
@@ -18,8 +18,8 @@
 |-----------|-----------|----------------|
 |id         |integer    |not null, PK    |
 |name       |string(150)|not null, unique|
-|createdAt  |dete       |not null        |
-|updatedAt  |dete       |not null        |
+|createdAt  |date       |not null        |
+|updatedAt  |date       |not null        |
 * unique index on `name`
 * Sequelize `hasMany` `Parks` association
 
@@ -30,8 +30,8 @@
 |name       |string(150)|not null, unique      |
 |locationId |integer    |not null,FK(Locations)|
 |description|text       |not null              |
-|createdAt  |dete       |not null              |
-|updatedAt  |dete       |not null              |
+|createdAt  |date       |not null              |
+|updatedAt  |date       |not null              |
 * unique index on `name`
 * Sequelize `belongsTo` `Locations` association
 * Sequelize `belongsToMany` `Users` through `Visited` association
@@ -43,8 +43,8 @@
 |id         |integer    |not null, PK      |
 |name       |string(150)|not null          |
 |userId     |integer    |not null,FK(Users)|
-|createdAt  |dete       |not null          |
-|updatedAt  |dete       |not null          |
+|createdAt  |date       |not null          |
+|updatedAt  |date       |not null          |
 * Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Parks` association
 
@@ -55,8 +55,8 @@
 |userId     |integer    |not null,FK(Users)|
 |parkId     |integer    |not null,FK(Parks)|
 |rate       |integer    |                  |
-|createdAt  |dete       |not null          |
-|updatedAt  |dete       |not null          |
+|createdAt  |date       |not null          |
+|updatedAt  |date       |not null          |
 
 # Reviews
 |column name|data type  |details           |
@@ -65,5 +65,5 @@
 |userId     |integer    |not null,FK(Users)|
 |parkId     |integer    |not null,FK(Parks)|
 |text       |text       |not null          |
-|createdAt  |dete       |not null          |
-|updatedAt  |dete       |not null          |
+|createdAt  |date       |not null          |
+|updatedAt  |date       |not null          |
