@@ -2,8 +2,8 @@
 |column name|data type  |details         |
 |-----------|-----------|----------------|
 |id         |integer    |not null, PK    |
-|username   |string(150)|not null, unique|
-|email      |string(50) |not null, unique|
+|username   |string(50) |not null, unique|
+|email      |string(255)|not null, unique|
 |password   |           |not null        |
 |createdAt  |date       |not null        |
 |updatedAt  |date       |not null        |
@@ -12,28 +12,29 @@
 * Sequelize `hasMany` `Routes` association
 * Sequelize `belongsToMany` `Parks` through `Visited` association
 
-# Locations
+# States
 |column name|data type  |details         |
 |-----------|-----------|----------------|
 |id         |integer    |not null, PK    |
-|name       |string(150)|not null, unique|
+|name       |string(25) |not null, unique|
 |createdAt  |date       |not null        |
 |updatedAt  |date       |not null        |
 * unique index on `name`
 * Sequelize `hasMany` `Parks` association
+* Sequelize `belongsToMany` `Parks` through `Locations` association
 
 # Parks
 |column name|data type  |details               |
 |-----------|-----------|----------------------|
 |id         |integer    |not null, PK          |
 |name       |string(150)|not null, unique      |
-|locationId |integer    |not null,FK(Locations)|
 |description|text       |not null              |
 |createdAt  |date       |not null              |
 |updatedAt  |date       |not null              |
 * unique index on `name`
 * Sequelize `belongsTo` `Locations` association
 * Sequelize `belongsToMany` `Users` through `Visited` association
+* Sequelize `belongsToMany` `States` through `Locations` association
 
 # Routes
 |column name|data type  |details           |
