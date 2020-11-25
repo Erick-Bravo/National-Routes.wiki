@@ -20,7 +20,6 @@
 |createdAt  |date       |not null        |
 |updatedAt  |date       |not null        |
 * unique index on `name`
-* Sequelize `hasMany` `Parks` association
 * Sequelize `belongsToMany` `Parks` through `Locations` association
 
 # Parks
@@ -32,8 +31,8 @@
 |createdAt  |date       |not null              |
 |updatedAt  |date       |not null              |
 * unique index on `name`
-* Sequelize `belongsTo` `Locations` association
 * Sequelize `belongsToMany` `Users` through `Visited` association
+* Sequelize `belongsToMany` `Routes` through `RoutesParks` association
 * Sequelize `belongsToMany` `States` through `Locations` association
 
 # Routes
@@ -45,7 +44,7 @@
 |createdAt  |date       |not null          |
 |updatedAt  |date       |not null          |
 * Sequelize `belongsTo` `Users` association
-* Sequelize `hasMany` `Parks` association
+* Sequelize `belongsToMany` `Parks` through `RoutesParks` association
 
 # Visited
 |column name|data type  |details           |
