@@ -1,26 +1,33 @@
+# NavBar
+* As a visitor: You will see a search bar, login/sign up options, and a welcome screen.
+* As a logged-in user: You will see a search bar, a parks tab, a profile page/routes tab, a welcome message indicating you are logged in, and a logout button.
+
 # Pages
 
+note: It can be assumed that logged-in users also have the same capabilities as the visitor, but not vice-versa.
+
 ## Home Page
-*As a visitor: 
-Can search and view existing parks.    
-* As a logged-in user: 
-- can also search and view existing parks.
-- You will also gain a profile tab and the ability to save parks to routes (which are displayed on profile)
-* As a logged-out user: you will see login/sign up options and a welcome screen. 
+* As a visitor: Can search and view existing parks.
+* As a logged-in user: You will gain a profile tab and the ability to save parks to routes (which are displayed on profile). A welcome message is shown.
 
-## Search results page ('/parks')
-* can search for books by Title, Author, ISBN and get a list of books matching that cri
+## Sign-Up Page
+* Displays a form that asks for name, email, password, password confirmation.
+* Throws an error if email already exists or password failed confirmation.  
 
-## Book pages ('/book')
-* as a logged-in user, can set status, ratings, and view, create, and edit reviews 
-* as a logged-out user, can see book pages, and read reviews
-* will have Title, author, cover picture, description, genre(s), and reviews
+## Search Results Page ('/parks')
+* Shows a list of results from the search input for parks by Name or State.
 
+## Park Page ('/parks/:id')
+* As a visitor: Can view park information and read reviews.
+* As a logged-in user: Can add a park to routes and set status(Will Visit/Visited), as well as, create/update/delete a review. (<------ BONUS?)
+
+## Profile/Routes Page ('/user/routes')
+* A logged-in user only has access to this feature: Displays all parks user has chosen from the search with the status of Will Visit/Visited
 
 ## Notes: 
 * What is a shelf going to look like, how are you going to interact with that feature
 What buttons will do on each
-* have conditional links for whether or not user is logged
+* have conditional links for whether or not the user is logged
 
 # Features
 
@@ -90,9 +97,6 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 6. Given that I am a logged-out user
 * When I try to navigate to the homepage at the / route
 * Then I will be redirected to the /login route
-
-# Signup
-As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Burn Books.
 
 ## Questions
 * Will the user enter a username and an email address to signup?
