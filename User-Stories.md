@@ -12,15 +12,15 @@ note: It can be assumed that logged-in users also have the same capabilities as 
 * As a logged-in user: You will gain a profile tab and the ability to save parks to routes (which are displayed on profile). A welcome message is shown.
 
 
-## Search Results Page ("/parks")
+## Search Results Page ("/search-results")
 * Shows a list of results from the search input for parks by Name or State.
 
-## Park Page ('/parks/:id')
+## Park Page ('/parks/:id(//+d)')
 * As a visitor: Can view park information and read reviews.
 * As a logged-in user: Can add a park to routes and set status(Will Visit/Visited), as well as, create/update/delete a review. (<------ BONUS?)
 
-## Profile/Routes Page ('/user/:id')
-* A logged-in user only has access to this feature: Displays all parks user has chosen from the search with the status of Will Visit/Visited
+## Profile/Routes Page ('/routes')
+* A logged-in user only has access to this feature: Defaults to "Visited" lists. Displays all parks user has chosen from the search with the status of Will Visit/Visited. Contains "Custom Route" option which creates a new route with chosen parks. 
 
 ## Notes: 
 * What is a shelf going to look like, how are you going to interact with that feature
