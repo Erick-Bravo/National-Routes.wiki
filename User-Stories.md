@@ -6,22 +6,22 @@
 
 note: It can be assumed that logged-in users also have the same capabilities as the visitor, but not vice-versa.
 
-## Home Page
+## Home Page ("/")
 * As a visitor: Can search and view existing parks.
 * As a logged-in user: You will gain a profile tab and the ability to save parks to routes (which are displayed on profile). A welcome message is shown.
 
-## Sign-Up Page
+## Sign-Up Page ("/sign-up")
 * Displays a form that asks for name, email, password, password confirmation.
 * Throws an error if email already exists or password failed confirmation.  
 
-## Search Results Page ('/parks')
+## Search Results Page ("/parks")
 * Shows a list of results from the search input for parks by Name or State.
 
 ## Park Page ('/parks/:id')
 * As a visitor: Can view park information and read reviews.
 * As a logged-in user: Can add a park to routes and set status(Will Visit/Visited), as well as, create/update/delete a review. (<------ BONUS?)
 
-## Profile/Routes Page ('/user/routes')
+## Profile/Routes Page ('/user/:id')
 * A logged-in user only has access to this feature: Displays all parks user has chosen from the search with the status of Will Visit/Visited
 
 ## Notes: 
@@ -29,27 +29,7 @@ note: It can be assumed that logged-in users also have the same capabilities as 
 What buttons will do on each
 * have conditional links for whether or not the user is logged
 
-# Features
 
-## 1. Books
-As a logged-in user, I want to be able to view my books' status, reviews, and other info
-As a logged-out user, I want to be able to view book pages. 
-UI must be accounted for 
-When I click My Books, it will display all the books from the database, with their respective ratings and statuses, I should be able to remove books as well. 
-
-## 2. Kindling Shelf 
-As a logged-in user, I want to be able to add and view books on my independent shelves from the book page and my profile page.
-
-## 3. Burns (reviews)
-* As a logged-in user, I want to be able to see all reviews on a book on that book's page. I want to be able to create reviews and have them persist after, and edit those reviews that I have created. 
-* As a logged-out user, I want to be able to see reviews on a book. 
-
-
-## 4. Torch status
-As a logged-in user, I want to be able to set a book to one of three available statuses (torch, torched, will torch)
-
-# Login
-As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 ## Questions
 ### Will the user enter a username or an email address to login?
