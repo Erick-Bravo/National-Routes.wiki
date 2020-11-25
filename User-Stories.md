@@ -1,11 +1,12 @@
 # Pages
 
 ## Home Page
-### As a visitor: 
+*As a visitor: 
 Can search and view existing parks.    
-### As a logged-in user: can also search and view existing parks.
-                       You will also gain a profile tab and the ability to save parks to routes (which are displayed on profile)
-### As a logged-out user: you will see login/sign up options and a welcome screen. 
+* As a logged-in user: 
+- can also search and view existing parks.
+- You will also gain a profile tab and the ability to save parks to routes (which are displayed on profile)
+* As a logged-out user: you will see login/sign up options and a welcome screen. 
 
 ## Search results page ('/parks')
 * can search for books by Title, Author, ISBN and get a list of books matching that cri
