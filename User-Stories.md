@@ -7,12 +7,10 @@
 note: It can be assumed that logged-in users also have the same capabilities as the visitor, but not vice-versa.
 
 ## Home Page ("/")
-* As a visitor: Can search and view existing parks.
+* As a visitor: Can search and view existing parks. Displays a form that asks for name, email, password, password confirmation.
+* Throws an error if email already exists or password failed confirmation.  
 * As a logged-in user: You will gain a profile tab and the ability to save parks to routes (which are displayed on profile). A welcome message is shown.
 
-## Sign-Up Page ("/sign-up")
-* Displays a form that asks for name, email, password, password confirmation.
-* Throws an error if email already exists or password failed confirmation.  
 
 ## Search Results Page ("/parks")
 * Shows a list of results from the search input for parks by Name or State.
