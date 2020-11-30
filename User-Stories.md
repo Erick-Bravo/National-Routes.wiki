@@ -1,6 +1,42 @@
-# NavBar
-* As a visitor: You will see a search bar, login/sign up options, and a welcome screen.
-* As a logged-in user: You will see a search bar, a parks tab, a profile page/routes tab, a welcome message indicating you are logged in, and a logout button.
+
+## Login/Header
+* As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+
+## Questions
+- Will the user enter a username or an email address to login?
+* User will login via email and password
+- What routes should we use for login?
+* User will login via /login route
+- Where should the user be redirected after login?
+* User will be redirected to the / homepage
+- Will we allow OAuth authentication via a third party?
+* Not yet -- maybe in a future story
+- What happens if the user doesn't exist yet?
+* Display the message Invalid Login :( please try again.
+- What happens if the user enters the wrong password?
+* Display the message Invalid Login :( please try again.
+- Should this story include allowing a user to reset their password?
+* Not yet -- maybe in a future story
+- Should logging in use session-based or use token-based authentication?
+* We will use token-based auth for now
+
+Acceptance Criteria
+Given that I'm a logged-out user and
+When I'm on the /login route
+Then there will be a login form with an email and password field and a "Login" button to submit the form.
+When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+Then at the top of the form, I will see a red message Invalid Login :( please try again.
+When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+Then at the top of the form, I will see a red message Invalid Login :( please try again.
+When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
+Then I will be redirected to the homepage at the / route.
+Given that I am a logged-in user
+When I refresh the homepage at the / route
+Then I will still be logged in
+Given that I am a logged-out user
+When I try to navigate to the homepage at the / route
+Then I will be redirected to the /login route
+
 
 # Pages
 
