@@ -231,53 +231,161 @@ As a user authorized or not I want to see each park's details.
   * Then deselect route from the drop-down list
   * And do not redirect.
 
+
 # Rate park/Add park to visited
 As a logged in user, I want to be able to rate a park and add it to my visited list, so that I can record where I have been and my experience at the park out of 5 stars.
 
 ### Questions
+- Will the user need to login before they can rate and add a park to their visited list? 
+	- Yes, user will need to login.
 - Where can the user rate the park? 
-  
-### Acceptance Criteria
+	- User can access the /parks/:id page and click the amount of stars they rate the park. 
+- Where can the user add the park to their visited list? 
+	* User can add the park they have visited by visiting park page and clicking "Visited" button.
 
+### Acceptance Criteria
+#### Given that I'm a logged-out user
+1. When I try to rate park or add park to my visited list
+	- Then I will be prompted to login.
+
+#### Given that I'm a logged in user
+2. When I rate a park on the park's page
+	- Then the park will display the stars you rate it
+3. When I mark the park as visited
+	- Then the park's page will show in bold that the park has been visited
+	- Then the park will display on the "Visited" list in /routes page
 
 # Remove park from visited
+As a logged in user, I want to be able to remove a park from my visited list so I can make my visited list accurate.
+
 
 ### Questions
+- Will the user need to login before they can remove a park from their "Visited" list? 
+	- Yes, user will need to login.
+- Where can the user remove the park from being visited? 
+	- User can access the /parks/:id page and click the visited button to unselect it. 
+	- Or they can access their "Visited" list and click the remove button.
 
 ### Acceptance Criteria
+#### Given that I'm a logged-out user
+1. When I try to remove a park from my visited list
+	- Then I will be prompted to login.
+
+#### Given that I'm a logged in user
+2. When I want to click on the "Visited" button on a park's page
+	- Then the button will unselect/unbold.
+	
+3. When I click "Remove/Delete" the park from my "Visited" list
+	- Then the "Visited" list will re-render to have the park removed.
 
 
 # Add park to the route
+As a logged in user, I want to be able to add a park and add it to my routes list, so that I can record where I want to visit. 
 
 ### Questions
+- Will the user need to login before they can add a park to a route list? 
+	- Yes, user will need to login.
+- Where can the user add the park to a route list? 
+	- User can access the /parks/:id page and be given a drop-down selection of available route lists to add the park in.
+- What will happen once the user add the park to a route? 
+	- The user will be prompted that the add was successful. 
+- What happens if the user wants to add the park to more than one route list? 
+	- This is still to be determined. 
 
 ### Acceptance Criteria
+#### Given that I'm a logged-out user
+1. When I try to add a park from my routes list
+	- Then there won't be any option to add a park to a list.
 
+#### Given that I'm a logged in user
+2. When I select a route list to add the park to
+	- Then a prompt/display will show that the park has been added to the routes list.
+	
+3. When I click "Remove/Delete" the park from my "Visited" list
+	- Then the "Visited" list will re-render to have the park removed.
 
 # Remove park from route
+As a logged in user, I want to be able to remove a park from my routes list so if I make a mistake, I can easily adjust it. 
 
 ### Questions
-
+- Will the user need to login before they can remove a park from their "Visited" list? 
+	- Yes, user will need to login.
+- Where can the user remove the park from routes list? 
+	- User will need to access their routes list at /routes/:id 
+	- Then click the remove button.
+- What happens if the user didn't mean to remove the park?
+	- The user will need to visit the park's page and add it to the list again. 
+	
 ### Acceptance Criteria
 
+#### Given that I'm a logged-out user
+1. When I try to remove a park from my route list
+	- Then I will be prompted to login because this feature isn't available.
+
+#### Given that I'm a logged in user
+2. When I want to click on the "Remove/Delete" button on my routes list
+	- Then the routes list will re-render an updated list with the park removed.
+	
 
 # Add a review on visited parks
+As a logged in user, I want to be able to write a review on a park I visited so that visitors to the site can see my experience at the location. 
 
 ### Questions
+- Will the user need to login before they can remove a park from their "Visited" list? 
+	- Yes, user will need to login.
+- Will the user need to visit the park before writing a review? 
+	- Yes, the user needs to mark the park as visited before they can write a review.
+- Where can the user write a review? 
+	- User can access the /parks/:id page and select the "Write a Review" button. 
+- Will the user be able to save their draft? 
+	- Not yet
+- What happens if the user changes their mind about writing a review? 
+	- They can select the cancel button and be re-directed back to the parks page.
+- Will the user be able to add more than one review?
+	- Yes.
 
 ### Acceptance Criteria
+#### Given that I'm a logged-out user
+1. When I try to write a review for a park
+	- Then I will need to login since the button won't be available for logged out users.
 
+#### Given that I'm a logged in user
+2. When I want to click on the "Write A Review" button on a park's page
+	- Then the user will be redirected to a new page to write a review
+	- There will be a text box for the user to write the review.
+3. When I want to submit the review
+	- Then I can click the "Submit" button
+4. When I want to cancel the review
+	- Then I can click the cancel button and be redirected to park page.
+	
 
 # Remove review
+As a logged in user, I want to be able to remove my review from a park so other viewers can't see my review because I changed my mind about my opinion.
 
 ### Questions
+- Will the user need to login before they can remove a a review? 
+	- Yes, user will need to login.
+- Where can the user remove the review? 
+	- User can access the /parks/:id page and click the remove button next to their review. 
+- What happens if the user didn't mean to delete their review?
+	- User will need to re-write their review
+	- This is pending further review.
 
 ### Acceptance Criteria
+#### Given that I'm a logged-out user
+1. When I try to remove a review
+	- Then I will need to login since the button won't be available to logged out users.
 
+#### Given that I'm a logged in user
+2. When I want to to remove a review
+	- Then the remove/delete button will be available next at the review I wrote only.
+	
+3. When I click "Remove/Delete" on my review
+	- Then the park page will re-render to have the review removed.
 
 # Pages
 
-note: It can be assumed that logged-in users also have the same capabilities as the visitor, but not vice-versa.
+Note: It can be assumed that logged-in users also have the same capabilities as the visitor, but not vice-versa.
 
 ## Home Page ("/")
 * As a visitor: Can search and view existing parks. Displays a form that asks for name, email, password, password confirmation.
@@ -294,7 +402,5 @@ note: It can be assumed that logged-in users also have the same capabilities as 
 ## Profile/Routes Page ('/routes')
 * A logged-in user only has access to this feature: Defaults to "Visited" lists. Displays all parks user has chosen from the search with the status of Will Visit/Visited. Contains "Custom Route" option which creates a new route with chosen parks. 
 
-
-
-# Logout
+## Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information from the rest of the users on this device.
