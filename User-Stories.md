@@ -6,7 +6,7 @@
 - Will the user enter a username or an email address to login?
 >  User will login via email and password
 - What routes should we use for login?
->  User will login via /login route
+>  User will login via "/login-in" route
 - Where should the user be redirected after login?
 >  User will be redirected to the "/routes"
 - Will we allow OAuth authentication via a third party?
@@ -51,8 +51,11 @@ Questions
 - Where should the user be redirected after signup?
 > redirect "/"
 - Will we allow OAuth authentication via a third party?
+> maybe in the future.
 - What happens if the user with the username or email already exists?
+> Gives error message "User Already Exists"
 - What happens if the user enters the wrong password confirmation?
+> Gives specific error message "Invalid password validation. Please try again"
 
 ### Acceptance Criteria
 1. Given that I'm a user who has not signed up yet and
@@ -71,6 +74,16 @@ Questions
 5. Given that I am a user that just signed up
 > When I refresh the homepage at the / route
 > Then I will still be logged in
+
+
+
+## Demo User
+As a first-time user who wants to demo National Routes, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access National Routes without having to go through the trouble of creating a new account.
+
+## Questions
+1. What pre-existing data would be available for demo user?
+> Custom route, some parks saved into routes and some reviews. 
+
 
 
 
