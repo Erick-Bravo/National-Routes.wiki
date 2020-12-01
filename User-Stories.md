@@ -1,8 +1,8 @@
 
-## Login/Header
+# Login/Header
 * As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
-## Questions
+### Questions
 - Will the user enter a username or an email address to login?
   * User will login via email and password
 - What routes should we use for login?
@@ -20,7 +20,7 @@
 - Should logging in use session-based or use token-based authentication?
   * We will use token-based auth for now
 
-Acceptance Criteria
+### Acceptance Criteria
 1. Given that I'm a logged-out user and
   * Then there will be a login form with an email and password field and a "Login" button to submit the form in the header.
 
@@ -38,10 +38,10 @@ Acceptance Criteria
   * Then I will still be logged in
 
 
-## Signup
+# Signup
 As an **unauthorized user**, I want to be able to sign up for the website via a signup form, so that I can access National Routes.
 
-Questions
+### Questions
 - Will the user enter a username and an email address to signup?
   * yes
 - Will we confirm their password during signup?
@@ -75,10 +75,10 @@ Questions
   * When I refresh the homepage at the / route
   * Then I will still be logged in
 
-## Demo User
+# Demo User
 As a first-time user who wants to demo National Routes, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access National Routes without having to go through the trouble of creating a new account.
 
-## Questions
+### Questions
 1. What pre-existing data would be available for the demo user?
   * Custom route, some parks saved into routes, and some reviews. 
 
@@ -230,6 +230,49 @@ As a user authorized or not I want to see each park's details.
 3. When on /parks/:id(\\d+) page 
   * Then deselect route from the drop-down list
   * And do not redirect.
+
+# Rate park/Add park to visited
+As a logged in user, I want to be able to rate a park and add it to my visited list, so that I can record where I have been and my experience at the park out of 5 stars.
+
+### Questions
+- Where can the user rate the park? 
+  
+### Acceptance Criteria
+
+
+# Remove park from visited
+
+### Questions
+
+### Acceptance Criteria
+
+
+# Add park to the route
+
+### Questions
+
+### Acceptance Criteria
+
+
+# Remove park from route
+
+### Questions
+
+### Acceptance Criteria
+
+
+# Add a review on visited parks
+
+### Questions
+
+### Acceptance Criteria
+
+
+# Remove review
+
+### Questions
+
+### Acceptance Criteria
 
 
 # Pages
