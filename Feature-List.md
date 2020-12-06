@@ -4,6 +4,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (write reviews, rate or add to routes)
+![](Login-singUp.gif)
 # 3. Parks
 * Prefilled National Parks information in the database
 * All users/visitors can see a list of parks
